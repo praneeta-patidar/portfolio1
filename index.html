@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio - Praneeta Patidar</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background-color: white;
+      color: #001f3f;
+    }
+    header {
+      background-color: #001f3f;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    nav {
+      background-color: #002b5c;
+      padding: 10px;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      padding: 8px 14px;
+      border: 2px solid white;
+      border-radius: 5px;
+    }
+    nav a:hover {
+      background-color: white;
+      color: #001f3f;
+    }
+    .page {
+      display: none;
+      padding: 30px;
+    }
+    button {
+      padding: 10px 20px;
+      background-color: #001f3f;
+      color: white;
+      border: 2px solid #001f3f;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+    button:hover {
+      background-color: white;
+      color: #001f3f;
+    }
+      @media (max-width: 600px) {
+      nav {
+        flex-direction: column;
+        gap: 10px;
+      }
+      nav a {
+        width: 90%;
+        text-align: center;
+        display: block;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header style="display:flex; justify-content:space-between; align-items:center;">
+    <div style="font-size:22px; font-weight:bold;">Praneeta Patidar</div>
+    <div style="width:90px; height:90px; border-radius:50%; border:3px solid white; background-color:#e6e6e6;
+      display:flex; align-items:center; justify-content:center; font-size:12px; color:#001f3f; font-weight:bold;">
+      PFP
+    </div>
+  </header>
+
+  <nav>
+    <a href="#" onclick="showPage('home')">Home</a>
+    <a href="#" onclick="showPage('about')">About</a>
+    <a href="#" onclick="showPage('assignments')">Assignments</a>
+    <a href="#" onclick="showPage('projects')">Projects</a>
+    <a href="#" onclick="showPage('contact')">Connect With Me</a>
+  </nav>
+
+  <section id="home" class="page" style="display:block;">
+    <h2>Welcome to My Portfolio</h2>
+    <p>This is a simple and clean portfolio created for assignment submission.</p>
+  </section>
+
+  <section id="about" class="page">
+    <h2>About Me</h2>
+    <p>I am <b>Praneeta Patidar</b>, an Integrated MCA student at <b>IIPS DAVV</b>.</p>
+    <p>Future Data Analyst</p>
+    <p>I am passionate about learning programming and exploring new technologies.</p>
+    <p>This is my portfolio created for my assignment submission.</p>
+  </section>
+
+  <section id="assignments" class="page">
+    <h2>My Assignments</h2>
+    <p>Click the button below to open my Data Science Assignment playlist:</p>
+    <a href="https://youtube.com/playlist?list=PLgL18dLZo2LUXwRoez1ajpGkV3K82viFZ&si=qEYDZ-GWBozN9snn" target="_blank">
+      <button>Data Science Assignment</button>
+    </a>
+  </section>
+
+  <section id="projects" class="page">
+    <h2>My Projects</h2>
+    <p></p>
+  </section>
+
+  <section id="contact" class="page">
+    <h2>Connect With Me</h2>
+    <ul>
+      <li><a href="https://github.com/praneeta-patidar" target="_blank">GitHub</a></li>
+      <li><a href="https://www.linkedin.com/in/praneeta-patidar-80466239a" target="_blank">LinkedIn</a></li>
+      <li><a href="mailto:praneetapurvi@gmail.com" target="_blank">Email: praneetapurvi@gmail.com</a></li>
+      <li><a href="https://youtube.com/@praneeta1843" target="_blank">YouTube</a></li>
+    </ul>
+  </section>
+
+  <script>
+    function showPage(pageId) {
+      document.querySelectorAll('.page').forEach(page => page.style.display = 'none');
+      document.getElementById(pageId).style.display = 'block';
+    }
+  </script>
+</body>
+</html>
